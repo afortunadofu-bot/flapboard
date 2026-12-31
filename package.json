@@ -1,0 +1,43 @@
+{
+  "name": "flapboard",
+  "version": "0.1.0",
+  "description": "Pipe anything into an airport split-flap board, right in your terminal.",
+  "type": "module",
+  "bin": {
+    "flapboard": "bin/flapboard.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "README.zh-TW.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "split-flap",
+    "solari",
+    "departure-board",
+    "terminal",
+    "watch",
+    "dashboard",
+    "animation",
+    "cli",
+    "pipe",
+    "fun"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/afortunadofu-bot/flapboard.git"
+  },
+  "homepage": "https://github.com/afortunadofu-bot/flapboard#readme",
+  "bugs": {
+    "url": "https://github.com/afortunadofu-bot/flapboard/issues"
+  }
+}
